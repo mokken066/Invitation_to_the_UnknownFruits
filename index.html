@@ -70,14 +70,6 @@
             </div>
             <div class="news-list">
                 <div class="news-item">
-                    <span class="news-date">2025.09.01</span>
-                    <span class="news-text">HP更新</span>
-                </div>
-                <div class="news-item">
-                    <span class="news-date">2025.11.23</span>
-                    <span class="news-text">イベント開催</span>
-                </div>
-                <div class="news-item">
                     <span class="news-date">2025.12.01</span>
                     <span class="news-text">HP更新</span>
                 </div>
@@ -88,6 +80,10 @@
                 <div class="news-item">
                     <span class="news-date">2026.9.26</span>
                     <span class="news-text">HP更新（タイムスケジュール決定!!）</span>
+                </div>
+                <div class="news-item">
+                    <span class="news-date">2026.12.3</span>
+                    <span class="news-text">HP更新</span>
                 </div>
             </div>
         </div>
@@ -114,6 +110,11 @@
                 <h2>過去のイベント</h2>
             </div>
             <div class="accordion">
+                <button class="accordion-button" onclick="loadEvent('2026')">
+                    <span>2026</span>
+                </button>
+                <div id="events-2026" class="accordion-content" style="display: none;"></div>
+
                 <button class="accordion-button" onclick="loadEvent('2025')">
                     <span>2025</span>
                 </button>
