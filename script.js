@@ -1,6 +1,6 @@
 // ★イベントが準備中かどうか
 // true：今年度開催、false：準備中
-const isEventReady = true; 
+const isEventReady = false; 
 
 let slideIndex = 0;
 let deferredPrompt;
@@ -46,12 +46,17 @@ function loadEvent(year) {
     thisPage = null;
 
     // ★Const
+    const events2026 = document.getElementById('events-2026');
     const events2025 = document.getElementById('events-2025');
     const events2024 = document.getElementById('events-2024');
     const events2023 = document.getElementById('events-2023');
     const events2022 = document.getElementById('events-2022');
 
     // ★ページ情報
+    if (year === '2026') {
+        thisEvent = events2026;
+        thisPage = 'events-2026.html';
+    }
     if (year === '2025') {
         thisEvent = events2025;
         thisPage = 'events-2025.html';
